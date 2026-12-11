@@ -1,0 +1,24 @@
+# --- Zig ---
+# ビルドキャッシュ（サブディレクトリ内のものも含む）
+.zig-cache/
+zig-cache/
+# ビルド成果物
+zig-out/
+# 取得した依存パッケージ（build.zig.zon から再取得可能）
+zig-pkg/
+
+# --- エディタ / IDE ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- その他 ---
+*.log
+.env
